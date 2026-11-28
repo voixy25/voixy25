@@ -43,7 +43,7 @@ I'm a Computer Science and Informatics student at the University of Ljubljana (U
 
 ## 💡 Projects & Collaboration
 
-I'm always open to interesting projects, freelance web work, and collaboration opportunities. Feel free to check out my repositories—such as [Vina Skomina](https://voixy25.github.io/VinaSkomina)—or reach out if you'd like to build something together!
+I'm always open to interesting projects, freelance web work, and collaboration opportunities. Feel free to check out my repositories—such as [Vina Skomina](https://vina.skomina.si)—or reach out if you'd like to build something together!
 
 ---
 
