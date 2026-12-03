@@ -12,7 +12,7 @@ I'm a Computer Science and Informatics student at the University of Ljubljana (U
 - 🔭 **Current Focus**: Algorithms & data structures, computer graphics, full-stack web development, and local AI tooling.
 - 🌱 **Currently Exploring**: Shader programming (WGSL/WebGPU), network security, and multi-agent developer workflows.
 - 💬 **Ask Me About**: Web development, Java/Python, computer graphics, or self-hosting setups.
-- 📫 **How to Reach Me**: [voixy4@gmail.com](mailto:voixy4@gmail.com)
+- 📫 **How to Reach Me**: [domen@skomina.si](mailto:domen@skomina.si)
 - ⚡ **Fun Fact**: When I'm not coding or studying, you'll probably find me lifting weights, playing chess, or filming and color-grading gym vlogs.
 
 ---
@@ -36,7 +36,7 @@ I'm a Computer Science and Informatics student at the University of Ljubljana (U
 
 ## 🔗 Connect with Me
 
-- **Twitter / X:** [@DomenSkomina](https://twitter.com/DomenSkomina)
+- **Twitter / X:** [@DomenSkomina](https://x.com/DomenSkomina)
 - **Instagram:** [@domenskomina](https://instagram.com/domenskomina)  
 
 ---
